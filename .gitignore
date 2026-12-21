@@ -1,0 +1,21 @@
+.vs/
+bin/
+obj/
+*.class
+__pycache__/
+
+/C++/Build-Systems/cmake-hello-world/CMakeUserPresets.json
+
+# Visual Studio workstation settings and compiler output
+*.vcxproj.user
+x64/
+x86/
+Debug/
+Release/
+**/nbproject/private/
+
+# Build directories used by the portable CMake instructions and presets
+/C++/Build-Systems/cmake-hello-world/build/
+/C++/Build-Systems/cmake-hello-world/out/
+
+/Java/Fundamentals/scanner-input-practice/
