@@ -1,16 +1,10 @@
-# Programming Exercises in C++, C#, Java and Python
+# Programming Exercises in C++ and Java
 
 Compare independent programs for strings, object-oriented design and standard input with a small CMake build and Java design-pattern examples. Runnable exercises keep their own entry points. The index includes the current exercises and learning drafts.
 
-[C#](#c-console) · [C++](#c-fundamentals) · [Java](#java) · [Python](#python) · [Problem solving](#problem-solving) · [CMake and patterns](#cmake-and-design-patterns)
+[C++](#c-fundamentals) · [Java](#java) · [Problem solving](#problem-solving) · [CMake and patterns](#cmake-and-design-patterns)
 
-## C# console
-
-Run the console solution in Visual Studio. 
-
-| Project | Description | Concepts demonstrated | Status |
-|---|---|---|---|
-| [Oop And String Exercises](C%23/Object-Oriented-Programming/oop-and-string-exercises) | Work through a console example using types and strings. | C# classes and string operations | Console run recorded |
+The [cheat-sheet collection](https://github.com/MaanHarahsheh/cheat-sheets) contains the Python reference and the C# OOP and string examples.
 
 ## C++ fundamentals
 
@@ -37,14 +31,6 @@ Compile each exercise’s source tree on its own. Several examples use the same 
 | [Inheritance And Method Overloading](Java/Object-Oriented-Programming/inheritance-and-method-overloading) | Compare inherited types and overloaded methods. | Inheritance and overload resolution | Compiled and launched |
 | [Interface And Abstract Class Hierarchy](Java/Object-Oriented-Programming/interface-and-abstract-class-hierarchy) | Trace a hierarchy of letter-named types. | Interfaces and abstract classes | Compiled and launched |
 | [Numeric Method Overloading](Java/Object-Oriented-Programming/numeric-method-overloading) | Compare overloads with numeric arguments. | Method selection | Compiled and launched |
-
-## Python
-
-| Project | Description | Concepts demonstrated | Status |
-|---|---|---|---|
-| [Scratch script](Python/Experiments/test%231.py) | Compare the active expression with commented examples. | Expressions and experiments | Printed 1 |
-
-Run the scratch script with Python 3.
 
 ## Problem solving
 
@@ -83,20 +69,18 @@ For the Java patterns, compile all sources in `src` into one output directory an
 
 ## Try one program per language
 
-From the repository root, use Visual Studio Developer PowerShell for the C++ compiler. The console example targets .NET 8, Java requires a JDK, and the scratch script uses Python 3. Install only the tools needed for the example you choose. Run each command for that example separately. Create a scratch directory for compiled output.
+From the repository root, use Visual Studio Developer PowerShell for the C++ compiler. The Java examples require a JDK. Install only the tools needed for the example you choose. Run each command for that example separately. Create a scratch directory for compiled output.
 
 ```powershell
 $out = Join-Path $env:TEMP "programming-examples"
 New-Item -ItemType Directory -Force $out | Out-Null
-dotnet run --project "C#/Object-Oriented-Programming/oop-and-string-exercises/ConsoleApp1.csproj"
 cl /nologo /EHsc "C++/Problem-Solving/watermelon/Source.cpp" /Fo"$out/watermelon.obj" /Fe"$out/watermelon.exe"
 "8" | & "$out/watermelon.exe"
 javac -d $out "Java/Fundamentals/boxed-integer-identity/src/App.java"
 java -cp $out App
-python "Python/Experiments/test#1.py"
 ```
 
-The Watermelon input above should print `YES`. The Python scratch script printed `1` in the recorded run.
+The Watermelon input above should print `YES`.
 
 
 
@@ -106,4 +90,4 @@ Maa'n Harahsheh.
 
 ## License
 
-The [MIT License](LICENSE) covers the author's exercise implementations in `C++/Experiments/`, `C++/Fundamentals/`, `C++/Problem-Solving/`, `C#/Object-Oriented-Programming/oop-and-string-exercises/Program.cs` and `Python/Experiments/test#1.py`. Java course material, build-system samples, assignment text and generated project files are outside this grant. The grant applies to original code authored by Maa'n Harahsheh. Third-party libraries, images, artwork, audio and other externally supplied materials retain their own terms.
+The [MIT License](LICENSE) covers the author's exercise implementations in `C++/Experiments/`, `C++/Fundamentals/` and `C++/Problem-Solving/`. Java course material, build-system samples, assignment text and generated project files are outside this grant. The grant applies to original code authored by Maa'n Harahsheh. Third-party libraries, images, artwork, audio and other externally supplied materials retain their own terms.
